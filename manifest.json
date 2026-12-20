@@ -4,9 +4,9 @@
   "display": "standalone",
   "name": "Kashtan",
   "orientation": "landscape",
-  "scope": "/",
+  "scope": "./",
   "short_name": "kashtan",
-  "start_url": "/",
+  "start_url": "./",
   "theme_color": "#ffffff",
   "lang": "uk"
 }
