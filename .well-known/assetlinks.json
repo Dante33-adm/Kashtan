@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.dante33_adm.twa",
-        "sha256_cert_fingerprints": ["43:95:EE:9A:65:BC:4C:07:D8:6B:3F:DA:FF:2E:FF:EA:45:29:D3:12:85:83:7E:7D:BD:AB:57:10:D2:62:CE:BB"]
+        "sha256_cert_fingerprints": ["FB:D8:65:AB:E6:D4:25:88:0A:43:8E:DF:7F:2A:DA:78:27:E5:9C:AC:D5:42:DF:25:3E:A3:F8:8A:44:DB:C3:B3"]
       }
     }]
